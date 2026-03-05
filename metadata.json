@@ -1,0 +1,5 @@
+{
+  "name": "TrustScan: Website Trust Score Analyzer",
+  "description": "Analyze website security and reliability with automated trust score generation, SSL checks, and historical reports.",
+  "requestFramePermissions": []
+}
